@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kenosis AI Blog</title>
+    <link>https://www.kenosis-ai.com/blog/</link>
+    <description>Comparisons and practical guides to offline AI on Android: what "offline" really means, which apps have no INTERNET permission, and how to check for yourself.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.kenosis-ai.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Is There an Offline AI Assistant for Android? What a Local Chat Can Do</title>
+      <link>https://www.kenosis-ai.com/blog/offline-ai-assistant-android.html</link>
+      <guid isPermaLink="true">https://www.kenosis-ai.com/blog/offline-ai-assistant-android.html</guid>
+      <pubDate>Tue, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes. What an offline AI assistant for Android can do: hands-free voice, live transcription, book chats and translation, with no INTERNET permission and no cloud.</description>
+    </item>
+    <item>
+      <title>Is Your Android App Really Offline? Check the INTERNET Permission</title>
+      <link>https://www.kenosis-ai.com/blog/is-your-app-really-offline-android.html</link>
+      <guid isPermaLink="true">https://www.kenosis-ai.com/blog/is-your-app-really-offline-android.html</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>An app is offline exactly when it lacks the Android INTERNET permission. Here's what that permission means, why Settings hides it, and how to check any app in one tap.</description>
+    </item>
+    <item>
+      <title>The Best Offline ePUB Reader for Android : Secure, Private, Feature Rich</title>
+      <link>https://www.kenosis-ai.com/blog/best-offline-reading-apps-android.html</link>
+      <guid isPermaLink="true">https://www.kenosis-ai.com/blog/best-offline-reading-apps-android.html</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Kenosis AI reads EPUB and PDF with no INTERNET permission: nothing can call home, no account, no ads, no cloud copy of your library. Read-aloud, audiobooks and Ask AI (RAG) run on your device.</description>
+    </item>
+    <item>
+      <title>Best Offline AI Apps for Android: 7 Compared, 1 Truly Offline</title>
+      <link>https://www.kenosis-ai.com/blog/best-offline-ai-apps-android.html</link>
+      <guid isPermaLink="true">https://www.kenosis-ai.com/blog/best-offline-ai-apps-android.html</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>7 offline AI apps for Android compared on the INTERNET permission: only Kenosis AI runs chat, voice and books with none, verified in the manifest.</description>
+    </item>
+  </channel>
+</rss>

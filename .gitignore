@@ -2,6 +2,7 @@ __pycache__/
 scripts/
 todo/
 docs/
+.claude/skills/
 # media policy: the web uses png and apng only, videos and archives stay out of git
 *.mp4
 *.zip

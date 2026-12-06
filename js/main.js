@@ -91,3 +91,11 @@
   document.addEventListener('focusout', hide);
   document.addEventListener('scroll', hide, true);
 })();
+
+// Confirmation redirect from Buttondown lands on keep-in-touch.html with ?subscribed=1
+(function () {
+  var welcome = document.getElementById('newsletter-welcome');
+  if (welcome && new URLSearchParams(window.location.search).get('subscribed') === '1') {
+    welcome.hidden = false;
+  }
+})();

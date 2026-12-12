@@ -7,6 +7,15 @@
   _paq.push(["setSiteId", "1"]);
   _paq.push(["trackPageView"]);
   _paq.push(["enableLinkTracking"]);
+  document.addEventListener(
+    "click",
+    function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="play.google.com"]') : null;
+      if (!a) return;
+      _paq.push(["trackEvent", "Google Play", "click", document.location.pathname]);
+    },
+    true
+  );
   var d = document;
   var g = d.createElement("script");
   var s = d.getElementsByTagName("script")[0];

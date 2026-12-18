@@ -12,7 +12,7 @@
     function (ev) {
       var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="play.google.com"]') : null;
       if (!a) return;
-      _paq.push(["trackEvent", "Google Play", "click", document.location.pathname]);
+      window._paq.push(["trackEvent", "Google Play", "click", document.location.pathname]);
     },
     true
   );
